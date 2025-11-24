@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "devfolio",
+    "title": "DevFolio - Developer Portfolio",
+    "description": "A modern, responsive developer portfolio built with Next.js, Tailwind CSS, and TypeScript.",
+    "tags": ["Next.js", "TypeScript", "Tailwind"],
+    "thumbnail": "/window.svg",
+    "images": ["/window.svg", "/globe.svg"],
+    "technologies": ["Next.js", "React", "TailwindCSS", "Vercel"],
+    "features": [
+      "App Router with dynamic routes",
+      "Responsive grid and components",
+      "Dark mode and SEO metadata"
+    ],
+    "github": "https://github.com/",
+    "demo": "https://example.com/"
+  },
+  {
+    "slug": "shopx",
+    "title": "ShopX - E-commerce UI Kit",
+    "description": "Reusable ecommerce UI components and pages with clean, accessible design.",
+    "tags": ["UI", "Design", "E-commerce"],
+    "thumbnail": "/file.svg",
+    "images": ["/file.svg", "/vercel.svg"],
+    "technologies": ["React", "Next.js", "Radix", "Tailwind"],
+    "features": [
+      "Product cards and filters",
+      "Shopping cart UI",
+      "Theming support"
+    ],
+    "github": "https://github.com/",
+    "demo": "https://example.com/"
+  },
+  {
+    "slug": "apihub",
+    "title": "API Hub - Swagger Tools",
+    "description": "Developer tools to explore and mock APIs with Swagger/OpenAPI support.",
+    "tags": ["APIs", "OpenAPI", "Tooling"],
+    "thumbnail": "/globe.svg",
+    "images": ["/globe.svg", "/next.svg"],
+    "technologies": ["Next.js", "TypeScript", "Tailwind"],
+    "features": [
+      "Swagger UI integration",
+      "Mock server",
+      "Collection sharing"
+    ],
+    "github": "https://github.com/",
+    "demo": "https://example.com/"
+  }
+]
+
+

@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "nextjs-16-app-router-guide",
+    "title": "Next.js 16 App Router: A Practical Guide",
+    "excerpt": "Learn how to build modern apps with the App Router, layouts, and dynamic routes.",
+    "date": "2025-01-15",
+    "cover": "/next.svg",
+    "content": "# Next.js 16 App Router\n\nThe App Router introduces nested layouts, streaming, and simpler data fetching. In this post, we'll walk through practical patterns and tips to get productive quickly."
+  },
+  {
+    "slug": "tailwindcss-4-tips",
+    "title": "Tailwind CSS v4: Tips for Clean, Fast UIs",
+    "excerpt": "Utility classes made simpler. Explore new features and how to structure components for clarity.",
+    "date": "2025-02-10",
+    "cover": "/vercel.svg",
+    "content": "# Tailwind CSS v4\n\nTailwind v4 streamlines configuration and DX. We'll cover patterns for responsive design, theming, and composition."
+  }
+]
+
+
